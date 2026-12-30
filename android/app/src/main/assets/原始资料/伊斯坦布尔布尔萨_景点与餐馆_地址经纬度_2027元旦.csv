@@ -1,0 +1,79 @@
+﻿分类,名称（当地语言/英文）,中文名,地址,纬度(lat),经度(lon),坐标状态,备注
+景点,Hagia Sophia / Ayasofya,圣索菲亚,"Ayasofya Meydanı No:1, Sultanahmet, Fatih",41.0085149,28.9799907,精确,01；世界遗产356
+景点,Sultanahmet Camii (Blue Mosque),蓝色清真寺,"Atmeydanı Caddesi 7, Sultanahmet, Fatih",41.0053843,28.9768534,精确,02；世界遗产356
+景点,At Meydanı / Sultan Ahmed Square,君士坦丁堡竞技场（苏丹艾哈迈德广场）,"At Meydanı, Binbirdirek, Fatih",41.0065157,28.9759773,精确,03；广场中心
+景点,Yerebatan Sarnıcı (Basilica Cistern),地下水宫,"Yerebatan Caddesi 1, Alemdar, Fatih",41.0084795,28.9783826,精确,04；入口附近
+景点,Topkapı Sarayı,托普卡帕宫（含后宫/珍宝馆）,"Sultanahmet, Cankurtaran, Fatih",41.011344,28.9832034,精确,05；国家宫殿局
+景点,Süleymaniye Camii,苏莱曼尼耶清真寺,"Prof. Dr. Sıddık Sami Onar Cd. 1, Süleymaniye, Fatih",41.0162287,28.9639548,精确,06；世界遗产356
+景点,İstanbul Arkeoloji Müzeleri,伊斯坦布尔考古博物馆,"Osman Hamdibey Yokuşu, Cankurtaran, Fatih",41.0116481,28.9817301,精确,07；主馆
+景点,Kapalıçarşı (Grand Bazaar),大巴扎,"Mühürdar Eminpaşa Sokağı, Mercan, Fatih",41.0109541,28.9680224,精确,08；建筑群中心
+景点,Mısır Çarşısı (Spice Bazaar),香料市场（埃及集市）,"Çiçekpazarı Sokağı, Eminönü, Fatih",41.0164786,28.9705376,精确,09
+景点,Sirkeci Büyük Postane,Sirkeci 中央邮局（盖真邮戳）,"Büyük Postane Caddesi, Sirkeci, Fatih",41.0147153,28.9738991,精确,10；内设邮政博物馆，同楼
+景点,Galata Kulesi,加拉塔塔,"Bereketzade Mah., Kuledibi, Beyoğlu",41.0256406,28.9742134,精确,11
+景点,Galata Köprüsü,加拉塔桥,"Karaköy–Eminönü, Beyoğlu/Fatih",41.0200769,28.9730878,精确,12；桥中点
+码头,Karaköy Pier,Karaköy 渡轮码头（Şehir Hatları）,"Rıhtım Caddesi, Karaköy, Beyoğlu",41.0214286,28.9767318,精确,13；通勤船上船点
+码头,Kadıköy Pier,Kadıköy 渡轮码头（Havaist İST-14 机场大巴）,"Kadıköy 码头, Yeldeğirmeni, Kadıköy",40.9930645,29.0225349,精确,13/17；去机场直达大巴起点
+景点,Hodjapasha,Hodjapasha 旋转舞演出场地,"Hocapaşa Hamamı Sokak 3B, Cağaloğlu, Fatih",41.0141839,28.9756525,精确,14；Mevlevi Sema
+街区,Kadıköy Çarşısı,Kadıköy 社区菜市场,"Muvakkıthane Caddesi 1, Yeldeğirmeni, Kadıköy",40.9901007,29.0233545,精确,17；本地人买菜吃饭核心
+浴场,Çemberlitaş Hamamı,Çemberlitaş 土耳其浴（1584，锡南）,"Vezirhanı Caddesi 8, Mahmutpaşa, Fatih",41.0085416,28.9716244,精确,16
+浴场,Şıfa Hamamı / Bath Yeşildirek,Yeşildirek / Şıfa 浴场（6:00 开门最早）,"Yolcu Hamam Sokağı, Emekyemez, Beyoğlu",41.0255132,28.9691698,精确,16；OSM 记 Shifa bath
+浴场,Firuzağa Hamamı / Çukurcuma Hamamı 1831,Firuzağa 浴场,"Çukurcuma Caddesi 45, Firuzağa, Beyoğlu",41.0316834,28.9804874,精确,16；同区域另有43号 Çukurcuma Hamamı
+浴场,Tarihi Galatasaray Hamamı,加拉塔萨雷历史浴场（1481，男女混浴观光）,"Turnacıbaşı Sokak 24, Kuloğlu, Beyoğlu",41.0328083,28.9798697,精确,16
+浴场,Cağaloğlu Hamamı,Cağaloğlu 浴场（1741）,"Cağaloğlu Hamamı Sokağı, Alemdar, Fatih",41.0106906,28.9756423,精确,16
+浴场,Cihangir Sauna,Cihangir Sauna（只收现金）,"Altıpatlar Sk. 8, Kuloğlu, Beyoğlu",41.0324084,28.981367,精确,16；男同志桑拿
+浴场,Aquarius Sauna,Aquarius Sauna（24h，评分低仅备用）,"Sadri Alışık Sokağı, Kuloğlu, Beyoğlu",41.0338468,28.9814932,精确,16；男同志桑拿
+景点,Ulu Cami,布尔萨大清真寺,"Kutucular Boğazı Sokak, Hanlar Bölgesi, Osmangazi, Bursa",40.1838059,29.0618995,精确,18；UNESCO 1452
+景点,Koza Han,Koza Han 丝绸商队驿站（1491）,"Uzun Çarşı Caddesi, Nalbantoğlu, Osmangazi, Bursa",40.1844464,29.0632519,精确,19；UNESCO 1452
+景点,Cumalıkızık,朱马勒克兹克村（活态村落）,"Yıldırım, Bursa",40.1752128,29.1726885,精确,20；UNESCO 1452-008；村庄中心点
+浴场,Eski Kaplıca / Armutlu Hamamı,Eski Kaplıca 老温泉浴场,"Eski Kaplıca Sokak, Kükürtlü, Osmangazi, Bursa",40.2024302,29.0234132,精确,21；UNESCO 1452
+餐馆,Çakmak Kahvaltı Salonu,Çakmak 早餐沙龙,"Çelebioğlu Sokağı, Sinanpaşa, Beşiktaş",41.0435139,29.0032621,精确,A；早餐街龙头
+餐馆,Van Kahvaltı Evi,凡城早餐屋,"Defterdar Yokuşu Sokağı, Firuzağa, Beyoğlu",41.0305054,28.9824699,精确,A；Cihangir 上坡
+餐馆,Privato Cafe,Privato,"Tımarcı Sokağı 3B, Şahkulu, Beyoğlu",41.0268623,28.9740831,精确,A；加拉塔塔下小巷
+餐馆,Karaköy Lokantası,Karaköy 食堂,"Kemankeş Caddesi, Karaköy, Beyoğlu",41.0245922,28.980028,精确,A；银行职员午餐地
+餐馆,Murat Muhallebicisi,Murat 布丁店,"Havyar Han İçi Sokağı, Karaköy, Beyoğlu",41.022319,28.975486,精确,A/D；1900年代老店
+餐馆,Anatolia Forno,Anatolia Forno 面包房,"Kemeraltı Caddesi No:5/C, Karaköy, Beyoğlu",,,仅地址,A；OSM 未单列，按门牌搜
+餐馆,红色 Simit 推车,红色芝麻圈推车,全城渡轮码头/电车站（官方统一定价）,,,流动,A；无固定点，30 TL/个
+餐馆,Halil Lahmacun,Halil 薄饼,"Güneşlibahçe Sokağı, Yeldeğirmeni, Kadıköy",40.9896999,29.0245378,精确,B；Kadıköy 市场
+餐馆,Borsam Taşfırın,Borsam 石炉薄饼（1968）,"Serasker Caddesi, Yeldeğirmeni, Kadıköy",40.9896288,29.0270148,精确,B
+餐馆,Filfil,Filfil 薄饼,"Yasa Sokak, Kadıköy",,,仅地址,B；OSM 未单列
+餐馆,Şampiyon Kokoreç,Şampiyon 烤羊肠,"Sahne Sokak, Beyoğlu 鱼市",,,仅地址,B；OSM 主店未单列（有 Pendik 分店）
+餐馆,Zülfü Usta Kokoreç,Zülfü Usta 烤羊肠,"Uzun Çarşı Caddesi, Mercan, Fatih",41.0130439,28.9676651,精确,B；大巴扎下方
+餐馆,Masal Kokoreç,Masal 烤羊肠,Kadıköy 市场内,,,仅地址,B；OSM 未单列
+餐馆,Kızılkayalar,Kızılkayalar 湿汉堡,"Sıraselveler Caddesi 2/C, Taksim, Beyoğlu",41.0361768,28.9846783,精确,B；开到凌晨5点
+餐馆,Bambi Cafe,Bambi 湿汉堡,"Sıraselveler Caddesi 2/J, Taksim, Beyoğlu",41.0359069,28.9846931,精确,B；与 Kızılkayalar 紧邻
+餐馆,Eminönü 码头烤鱼船,Eminönü 烤鱼面包船,Galata 桥脚 / Eminönü 码头,,,仅地址,B；认固定摊位、先看标价
+餐馆,Vefa Bozacısı 1876,Vefa 博扎老店（1876）,"Vefa Caddesi 66, Molla Hüsrev, Fatih",41.0153241,28.9584185,精确,B；离苏莱曼尼耶不远
+餐馆,Fazıl Bey'in Türk Kahvesi,Fazıl Bey 现煮 salep/咖啡,"Serasker Caddesi, Yeldeğirmeni, Kadıköy",40.9903913,29.024756,精确,"B；另有 Bahariye 分店 40.98649,29.02795"
+餐馆,烤栗子推车,烤栗子推车,Eminönü 码头 / Nişantaşı 后街,,,流动,B；冬季限定
+餐馆,Çiya Sofrası,Çiya 家常菜（主厨 Musa Dağdeviren）,"Güneşlibahçe Sokağı 43, Yeldeğirmeni, Kadıköy",40.9893469,29.0244294,精确,C；安纳托利亚地方菜
+餐馆,Çiya Kebap,Çiya 烤肉（同街姊妹店）,"Güneşlibahçe Sokağı, Yeldeğirmeni, Kadıköy",40.9892858,29.0242265,精确,C；另有 Çiya Kebap 2 同街
+餐馆,Yanyalı Fehmi Lokantası,Yanyalı Fehmi 食堂（1919）,"Yağlıkçı İsmail Sokağı 1, Osmanağa, Kadıköy",40.9907651,29.025509,精确,C；招牌 Yanya köfte
+餐馆,Kanaat Lokantası,Kanaat 食堂（1933，只收现金）,"Selmani Pak Caddesi 9, Sultantepe, Üsküdar",41.0258196,29.0164724,精确,C；亚洲区老牌
+餐馆,Hacı Abdullah Lokantası,Hacı Abdullah（1888，奥斯曼宫廷菜）,"Atıf Yılmaz Caddesi 9/A, Hüseyinağa, Beyoğlu",41.0352491,28.9803137,精确,C
+餐馆,Tarihi Sultanahmet Köftecisi Selim Usta,苏丹艾哈迈德肉丸老店（1920）,"Divanyolu Caddesi 12, Binbirdirek, Fatih",41.008003,28.9769669,精确,C；景点旁本地人多
+餐馆,Tarihi Selim Usta Kebap,Selim Usta 炭烤（Kadıköy，1985）,"Moda Caddesi, Kadıköy",,,仅地址,C；OSM 未单列
+餐馆,Öz Kilis Kebap,Öz Kilis 基利斯烤肉,"Millet Caddesi, Aksaray, Fatih",,,仅地址,C；OSM 未单列
+餐馆,Şehzade Cağ Kebap,Şehzade Cağ 烤肉,"Hoca Paşa Sokağı 6, Cağaloğlu, Fatih",41.0140192,28.9752694,精确,C；只卖 cağ kebap
+餐馆,Hocapaşa Pidecisi,Hocapaşa 柴火皮德饼,"Hoca Paşa Sokağı 19, Cağaloğlu, Fatih",41.0139756,28.9756056,精确,C；上班族午餐
+餐馆,Dürümzade,Dürümzade 烤肉卷,"Topçekenlerr Sokağı, Hüseyinağa, Beyoğlu",41.035399,28.9773125,精确,C；Pera Döner 一组
+餐馆,Tarihi Mavi Döner,Mavi Döner 老店（1968）,"Sirkeci 邮政总局旁, Fatih",,,仅地址,C；OSM 未单列
+餐馆,Bayramoğlu Döner,Bayramoğlu 柴火烤肉,"Seyfi Baba Sokağı, Rüzgarlıbahçe, Beykoz",41.0950032,29.0996374,精确,C；几乎全本地人，离住处远
+餐馆,Sayla Mantı,Sayla 曼提饺子,"Nail Bey Sokağı, Bahariye, Kadıköy",40.9885585,29.0277437,精确,C；Sinop Mantı 同街
+餐馆,Tarihi Kalkanoğlu Pilavcısı,Kalkanoğlu 米饭老店（1856）,"Ayhan Işık Sokak 14A, Kuloğlu, Beyoğlu",41.0341546,28.9801885,精确,C；只做米饭
+餐馆,Köşkeroğlu,Köşkeroğlu（开心果 katmer）,"Karantina Sokağı, Karaköy, Beyoğlu",41.0229007,28.9760947,精确,D；另有 Necatibey Cd. 分店
+餐馆,Karaköy Güllüoğlu,Karaköy Güllüoğlu 果仁蜜饼,"Kemankeş Caddesi 67, Karaköy, Beyoğlu",41.0248853,28.9809581,精确,D；baklava 首选
+餐馆,Hafız Mustafa 1864,Hafız Mustafa 1864,"Hüdavendigar Caddesi, Cağaloğlu, Fatih",41.0146124,28.9756509,精确,"D；另有 Sirkeci 24h 店 41.01601,28.97336"
+餐馆,Ali Muhiddin Hacı Bekir,Hacı Bekir（1777，lokum）,"Hamidiye Caddesi, Sirkeci, Fatih",41.0157908,28.973523,精确,D
+餐馆,Saray Muhallebicisi,Saray 牛奶布丁,"İstiklal Caddesi, Asmalı Mescit, Beyoğlu",41.0346663,28.980409,精确,D
+餐馆,Göreme Muhallebicisi,Göreme 布丁（1965）,"Kurtuluş Caddesi 60, Şişli",,,仅地址,D；OSM 未单列
+餐馆,Asi Künefeleri Sultanahmet,Hatay Asi 库纳法,"Divan Yolu Caddesi, Alemdar, Fatih",41.0082707,28.974289,精确,D；现做 künefe
+餐馆,Aret'ın Yeri,Aret'ın Yeri（亚美尼亚/希腊 meze）,"Kameriye Sokak 9, Nevizade, Beyoğlu",,,仅地址,D；鱼市巷顶楼
+餐馆,Balat Sahil Restoran,Balat Sahil 老 meyhane,"Mürselpaşa Caddesi 245, Balat, Fatih",,,仅地址,D；OSM 未单列
+餐馆,Kurukahveci Mehmet Efendi,Mehmet Efendi 咖啡烘焙（买粉）,"Tahmis Sokağı, Eminönü, Fatih",41.0165533,28.9702736,精确,D
+餐馆,Baylan Pastanesi,Baylan 老字号甜品（kup griye）,"Muvakkithane Caddesi 19, Yeldeğirmeni, Kadıköy",40.9903722,29.0237797,精确,D；亚洲区最后一晚
+餐馆,Mavi Dükkân（蓝店）,Mavi Dükkân İskender（1930s）,"Atatürk Caddesi 60, Tayyare 文化中心旁, Osmangazi, Bursa",,,仅地址,E；895 TL，不接预订
+餐馆,Kebapçı İskender,Kebapçı İskender（1960 现址）,"Ünlü Caddesi 7, Kayıhan, Osmangazi, Bursa",40.1824585,29.0686847,精确,"E；1,295 TL"
+餐馆,Uludağ Kebapçısı,Uludağ Kebapçısı（1964）,"Uluyol, Şirin Sk. 12, Kent Meydanı 电车站旁, Bursa",,,仅地址,E；950 TL，不卖酒
+餐馆,İskender Efendi Konağı,İskender Efendi Konağı,"Soğanlı 植物园内, Bursa",,,仅地址,E；离 Heykel 8 km
+餐馆,Kayhan Pideli Köftecileri,Kayhan 皮德肉丸（1871溯源）,"Kayhan 市场, Osmangazi, Bursa",,,仅地址,E
+餐馆,Abidin Usta,Abidin Usta 家常炖菜,"Tuzpazarı, Bayathane Caddesi 8, Bursa",,,仅地址,E；0224 222 23 78
