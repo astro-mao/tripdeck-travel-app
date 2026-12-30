@@ -1,0 +1,16 @@
+{
+  "name": "行册 TripDeck · 旅行攻略日程",
+  "short_name": "行册",
+  "description": "把 AI 写的 md 旅游攻略，编译成落地当天能照着走的时间线。离线可用。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2efe9",
+  "theme_color": "#16463a",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
